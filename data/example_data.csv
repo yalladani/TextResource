@@ -1,0 +1,15 @@
+TextResourceId,DateCreated,TextResourceValue,IsDeleted
+checkout.Pay,2023-01-01,Pay,False
+Harrods.checkout.Pay,2023-01-02,Pay (Harrods),False
+Selfridges.checkout.Pay,2023-01-03,Pay (Selfridges),False
+checkout.Cancel,2023-01-04,Cancel,False
+Harrods.checkout.Cancel,2023-01-05,Cancel (Harrods),False
+product.AddToCart,2023-01-06,Add to Cart,False
+Harrods.product.AddToCart,2023-01-07,Add to Cart (Harrods),False
+Selfridges.product.AddToCart,2023-01-08,Add to Cart (Selfridges),False
+product.RemoveFromCart,2023-01-09,Remove from Cart,False
+Harrods.product.RemoveFromCart,2023-01-10,Remove from Cart (Harrods),False
+checkout.Shipping,2023-01-11,Shipping,False
+checkout.Billing,2023-01-12,Billing,False
+Harrods.checkout.Billing,2023-01-13,Billing (Harrods),False
+Selfridges.checkout.Billing,2023-01-14,Billing (Selfridges),False

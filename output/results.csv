@@ -1,0 +1,15 @@
+TextResourceId,DateCreated,TextResourceValue,IsDeleted,IsParent,ParentTextResourceId,CoreSegment,GroupSize
+checkout.Pay,2023-01-01,Pay,False,True,,checkout.Pay,3
+Harrods.checkout.Pay,2023-01-02,Pay (Harrods),False,False,checkout.Pay,checkout.Pay,3
+Selfridges.checkout.Pay,2023-01-03,Pay (Selfridges),False,False,checkout.Pay,checkout.Pay,3
+checkout.Cancel,2023-01-04,Cancel,False,True,,checkout.Cancel,2
+Harrods.checkout.Cancel,2023-01-05,Cancel (Harrods),False,False,checkout.Cancel,checkout.Cancel,2
+product.AddToCart,2023-01-06,Add to Cart,False,True,,product.AddToCart,3
+Harrods.product.AddToCart,2023-01-07,Add to Cart (Harrods),False,False,product.AddToCart,product.AddToCart,3
+Selfridges.product.AddToCart,2023-01-08,Add to Cart (Selfridges),False,False,product.AddToCart,product.AddToCart,3
+product.RemoveFromCart,2023-01-09,Remove from Cart,False,True,,product.RemoveFromCart,2
+Harrods.product.RemoveFromCart,2023-01-10,Remove from Cart (Harrods),False,False,product.RemoveFromCart,product.RemoveFromCart,2
+checkout.Shipping,2023-01-11,Shipping,False,True,,checkout.Shipping,1
+checkout.Billing,2023-01-12,Billing,False,True,,checkout.Billing,3
+Harrods.checkout.Billing,2023-01-13,Billing (Harrods),False,False,checkout.Billing,checkout.Billing,3
+Selfridges.checkout.Billing,2023-01-14,Billing (Selfridges),False,False,checkout.Billing,checkout.Billing,3

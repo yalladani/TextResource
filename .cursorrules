@@ -1,0 +1,168 @@
+# Text Resource Parent Detection Project - Cursor Rules
+
+## Project Overview
+This project implements an algorithm to detect parent-child relationships between TextResourceId records based on their dot-separated structure. The goal is to identify canonical (generic) versions of text resources and their brand-specific overrides.
+
+## Code Style & Standards
+
+### Python Guidelines
+- Use type hints for all function parameters and return values
+- Follow PEP 8 style guidelines
+- Use descriptive variable and function names
+- Add comprehensive docstrings for all public functions and classes
+- Use logging for important operations and debugging
+
+### Project Structure
+- Keep core algorithm logic in `src/parent_detector.py`
+- Data loading utilities in `src/data_loader.py`
+- Tests in `tests/` directory
+- Analysis scripts in `notebooks/` directory
+- Output files in `output/` directory
+
+### Documentation Requirements
+- All public functions must have docstrings with Args, Returns, and Examples
+- Complex algorithms should include inline comments explaining the logic
+- README.md should be kept up to date with usage examples
+
+## Algorithm-Specific Rules
+
+### Parent Detection Logic
+- Core segments must be real TextResourceIds that exist in the dataset
+- Parent selection follows strict hierarchy: fewest dots → exact core match → alphabetical → DateCreated
+- All edge cases should be handled gracefully
+- Performance considerations for large datasets (45K+ records)
+
+### Data Handling
+- Always validate input data before processing
+- Handle missing or null values appropriately
+- Provide clear error messages for invalid data
+- Support both CSV and database input sources
+
+### Testing Requirements
+- Unit tests for all core functions
+- Integration tests for complete pipeline
+- Performance tests for large datasets
+- Edge case testing (empty data, invalid formats, etc.)
+
+## File Naming & Organization
+
+### Source Files
+- Use descriptive names: `parent_detector.py`, `data_loader.py`
+- Keep related functionality together
+- Separate concerns (data loading vs. algorithm logic)
+
+### Test Files
+- Test files should mirror source file structure
+- Use descriptive test method names
+- Include both positive and negative test cases
+
+## Performance Considerations
+
+### Memory Usage
+- Use generators where possible for large datasets
+- Avoid loading entire datasets into memory unnecessarily
+- Consider streaming approaches for very large files
+
+### Processing Speed
+- Optimize core algorithm for O(n²) complexity where n is number of records
+- Use efficient data structures (sets for lookups)
+- Profile performance on realistic dataset sizes
+
+## Error Handling
+
+### Input Validation
+- Validate required columns exist
+- Check for empty or null data
+- Verify data types and formats
+- Provide helpful error messages
+
+### Algorithm Robustness
+- Handle edge cases gracefully
+- Don't fail on unexpected data formats
+- Log warnings for suspicious patterns
+- Provide fallback behavior where appropriate
+
+## Output Requirements
+
+### Result Format
+- Include all original columns plus algorithm results
+- Add IsParent, ParentTextResourceId, CoreSegment, GroupSize columns
+- Ensure consistent data types and formats
+- Provide clear documentation of output schema
+
+### Statistics & Reporting
+- Generate comprehensive statistics about results
+- Include group size distributions
+- Report processing time and performance metrics
+- Provide validation summaries
+
+## Integration Guidelines
+
+### Database Connections
+- Support multiple database types (PostgreSQL, BigQuery, etc.)
+- Use connection pooling for efficiency
+- Handle connection errors gracefully
+- Support custom SQL queries
+
+### File I/O
+- Support multiple input formats (CSV, JSON, etc.)
+- Handle encoding issues properly
+- Provide progress indicators for large files
+- Implement proper error handling for file operations
+
+## Security Considerations
+
+### Data Privacy
+- Don't log sensitive data
+- Handle PII appropriately
+- Use secure connection strings
+- Validate input to prevent injection attacks
+
+### Error Messages
+- Don't expose internal system information
+- Provide user-friendly error messages
+- Log technical details separately from user output
+
+## Maintenance & Updates
+
+### Version Control
+- Use meaningful commit messages
+- Tag releases appropriately
+- Keep dependencies updated
+- Document breaking changes
+
+### Code Quality
+- Run tests before committing
+- Use linting tools (flake8, black)
+- Maintain good test coverage
+- Refactor complex functions
+
+## Future Enhancements
+
+### Scalability
+- Design for horizontal scaling
+- Consider distributed processing
+- Plan for incremental updates
+- Support real-time processing
+
+### Extensibility
+- Make algorithm configurable
+- Support custom parent selection rules
+- Allow plugin architecture
+- Design for multiple use cases
+
+## Communication
+
+### Documentation
+- Keep README.md comprehensive and up-to-date
+- Document all configuration options
+- Provide usage examples
+- Include troubleshooting guides
+
+### Code Comments
+- Explain complex algorithms
+- Document business logic
+- Include performance notes
+- Reference related issues or decisions
+
+Remember: This project processes real business data and must be reliable, performant, and maintainable. Always prioritize correctness over cleverness, and ensure the code is readable and well-documented.
